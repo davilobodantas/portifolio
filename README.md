@@ -2,7 +2,7 @@
 
 Portfólio profissional de **Davi Lobo**, estudante de Engenharia de Software (CEUMA) com foco em desenvolvimento web, IA e automação. Aplicação React completa, responsiva, bilíngue (PT/EN), com tema claro/escuro e consumo da API pública do GitHub.
 
-🔗 **Deploy:** https://SEU-PROJETO.vercel.app
+🔗 **Deploy:** https://portifolio-indol-alpha-70.vercel.app
 📦 **Repositório:** https://github.com/davilobodantas/portifolio
 
 ## Prints de tela
