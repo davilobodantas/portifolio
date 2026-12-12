@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 246 249 254;
+  --surface: 255 255 255;
+  --line: 217 226 242;
+  --fg: 15 23 42;
+  --muted: 88 102 128;
+  --accent: 37 99 235;
+}
+
+.dark {
+  --bg: 8 12 22;
+  --surface: 14 20 35;
+  --line: 30 42 64;
+  --fg: 241 245 251;
+  --muted: 148 163 184;
+  --accent: 89 160 255;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  body { @apply bg-bg font-sans text-fg antialiased; background-image: radial-gradient(60rem 28rem at 50% -8%, rgb(var(--accent) / 0.14), transparent); background-repeat: no-repeat; }
+  h1, h2, h3 { @apply font-display; letter-spacing: -0.025em; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-accent; outline-style: solid; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center gap-2 rounded-lg border border-line bg-surface px-4 py-2.5 text-sm font-semibold text-fg transition-colors hover:border-accent/60; }
+  .btn-primary { @apply border-accent bg-accent text-bg hover:bg-accent/90; }
+  .tag { @apply rounded-md border border-line px-2 py-1 text-xs text-muted; }
+  .card { @apply rounded-2xl border border-line bg-surface; }
+}
